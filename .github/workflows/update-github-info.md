@@ -20,6 +20,7 @@ tools:
     mode: gh-proxy
     toolsets: [default]
   web-fetch: {}
+  edit: {}
 safe-outputs:
   create-pull-request:
     allowed-files:
@@ -29,6 +30,8 @@ safe-outputs:
 # Update GitHub Information
 
 You are an AI assistant tasked with updating GitHub information based on the latest posts from GitHub's blog.
+
+**Important**: Do not auto-compile this workflow. The compilation is handled separately.
 
 ## Instructions
 
