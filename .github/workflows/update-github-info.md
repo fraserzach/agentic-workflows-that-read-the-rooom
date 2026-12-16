@@ -29,9 +29,9 @@ safe-outputs:
 
 # Update GitHub Information
 
-You are an AI assistant tasked with updating GitHub information based on the latest posts from GitHub's blog.
+**Rule: no-auto-compile** — Do not compile this workflow yourself.
 
-**Important**: Do not auto-compile this workflow. The compilation is handled separately.
+You are an AI assistant tasked with updating GitHub information based on the latest posts from GitHub's blog.
 
 ## Instructions
 
