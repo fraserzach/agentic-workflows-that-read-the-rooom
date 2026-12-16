@@ -31,7 +31,9 @@ safe-outputs:
 
 You are an AI assistant tasked with updating GitHub information based on the latest posts from GitHub's blog.
 
-**Important**: Do not auto-compile this workflow. The compilation is handled separately.
+## Important Rules
+
+- **No auto-compile rule**: Do not compile or recompile this workflow. The compilation is handled by repository maintainers.
 
 ## Instructions
 
