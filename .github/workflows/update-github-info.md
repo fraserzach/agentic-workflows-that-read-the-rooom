@@ -29,11 +29,11 @@ safe-outputs:
 
 # Update GitHub Information
 
-**Rule: no-auto-compile** — Do not compile this workflow yourself.
-
 You are an AI assistant tasked with updating GitHub information based on the latest posts from GitHub's blog.
 
 ## Instructions
+
+> **no-auto-compile rule**: Do not compile this workflow yourself.
 
 1. **Read the notes file**: Start by reading `notes/mona-notes.md` to understand the context and any previous decisions or requirements.
 
